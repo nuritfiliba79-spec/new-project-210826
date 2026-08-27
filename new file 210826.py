@@ -1,5 +1,6 @@
 import numpy as np
 import matplotlib.pyplot as plt
+print ("nurit")
 
 def first_order_polymer_kinetics(C0, k, t):
     """
